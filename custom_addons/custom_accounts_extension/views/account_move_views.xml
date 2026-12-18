@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <odoo>
+    <!-- this code adds fields in the the invoicing form -->
     <record id="view_move_form_inherited" model="ir.ui.view">
         <field name="name">account.move.form</field>
         <field name="model">account.move</field>
@@ -17,6 +18,7 @@
     </record>
 
     <record id="view_invoice_tree_inherited" model="ir.ui.view">
+           <!-- this code adds fields in the the invoicing tree -->
         <field name="name">account.move.tree</field>
         <field name="model">account.move</field>
         <field name="inherit_id" ref="account.view_invoice_tree"/>
