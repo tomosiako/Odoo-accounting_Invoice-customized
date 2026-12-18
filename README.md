@@ -1,5 +1,6 @@
 # Odoo-accounting_Invoice-customized
-Customizing invoice/accoounting in odoo17
+the custom module customizes the odoo1 accounting(invoicing module) to add new features and functionalities to the existing module. The module is built on top of the existing odoo17 accounting module and adds new features such as new fields and new views. The module adds four more columns to the invoice which are previous,new,actual and quantity.The previous field records the previous meter reading, the new field records the new meter reding, the actual records the difference between the new and previous reading while the quantity field records the the value from the actual reading field.
+## Customizing invoice/accoounting in odoo17
 ## Setting up the environment
 ### step 1
 create a user on your postgres database and upgrade the user to supper user
@@ -21,3 +22,5 @@ Add Project configuration in Pycharm
 ### step 7
 Test Run Odoo 17 by click the run button or running the command below on the terminal:
 ./odoo-bin -c conf/odoo.conf
+
+Here is the link to the github repository for the module:https://github.com/tomosiako/Odoo-accounting_Invoice-customized.git
